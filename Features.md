@@ -1,6 +1,6 @@
 # 기능 현황
 
-2026-08-11 기준 · 테스트 465 green · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md) · [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)
+2026-08-12 기준 · 테스트 **472 green** · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md) · [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)
 
 ## 되는 것 (실물 검증)
 
@@ -22,6 +22,7 @@
 - **전송 완료 = 수신측 격리 성공의 종단 확인(ack)** — "전달됨 · 확인 대기 → 완료"
 - 수신 무해화: 위험 등급 판정 → `.beepq` 봉인 → 격리함(승인 = 실체화 · 다운로드 폴더)
 - **OS 격리 표식** — macOS quarantine xattr + **Windows MotW(Zone.Identifier)** 실물
+- **수신 이미지 미리보기** — 격리함 썸네일 + 대화 스레드 인라인. 승인 전에도 무엇인지 보이되, **픽셀은 격리 프로세스가 만든다**(본체는 이미지 파서를 링크하지 않는다)
 
 ### 셸·UI·설정
 - 커스텀 컨트롤 17종(전 플랫폼 동일 렌더) — 최신: **Switch**(mac/iOS 스타일 · 크기 배율 옵션)
@@ -30,8 +31,9 @@
 - **프로필** — 편집 화면(이미지·이름·이메일·전화 + 항목별 공개 토글 · 기본 전부 비공개) · **세션 경유 교환**(연결된 상대에게만 자동 프리페치 · 브로드캐스트 미포함) · 목록 아바타 2줄 행(굵은 발견 이름 + 프로필 이름) · 우클릭 프로필 보기 카드 · **아바타 실사진**(imgdec 격리 디코드 — 파서는 본체 미링크)
 
 ### 배포
-- v0.1.3 공개 — 5타깃 × 2채널 · SHA256SUMS · Homebrew 탭 · winget/choco 매니페스트(게시 대기)
+- **v0.1.4 공개** — 5타깃 × 2채널 · 자산 14종 · SHA256SUMS · Homebrew 탭 · winget/choco 매니페스트(게시 대기)
 - 더블클릭 실행(macOS 번들·Windows 탐색기 감지 → 창 모드)
+- 격리 디코더(`nbeep-imgdec`)가 **전 채널에 동봉**된다 — 없으면 사진 자리에 이니셜 아바타로 조용히 폴백
 
 ## 진행 중 / 예정
 
@@ -41,5 +43,10 @@
 | 그룹 관리·그룹 전송 | 예정(M5) |
 | 메시지 등급·알림·수신확인(ADR-0010) | 설계 완료 — 확정 대기 |
 | 전송 재개·진행 동기(청크 윈도) | 설계 등록 — 방향 결정 대기 |
-| imgdec 배포 동봉·수신 파일 미리보기·권한 강등 | 코어 완료 — 잔여 |
+| imgdec **권한 강등**(잡오브젝트/seccomp) | 코어·포장 동봉·수신 미리보기 완료 — **권한 강등만 잔여** |
 | 검사(AV) 어댑터 · AMSI | 예정 |
+| 트레이 상주 · 알림 | 예정(알림은 ADR-0010 확정에 종속) |
+| SAS(안전 번호) 대조 화면 | 파생·60자리는 구현 — 표시 지점 미구현 |
+| 폴더 전송 · 수락 후 취소 | 예정 |
+| L1 링크 상태 구독 · S4 유니캐스트 발견 | 예정 |
+| 코드 서명·공증(macOS 공증 · Windows 인증서) | 비용 결정 대기 — 현재는 미서명 |
