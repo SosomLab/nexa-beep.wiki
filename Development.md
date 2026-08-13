@@ -16,7 +16,7 @@ MSRV 1.82(잠정) · 의존성 퍼미시브 온리(GPL/LGPL 금지).
 ## 테스트
 
 ```sh
-cargo test --workspace              # 전체(현재 498 green — main은 항상 green)
+cargo test --workspace              # 전체(현재 565 green — main은 항상 green)
 cargo test -- --ignored             # 실네트워크 필요 테스트(멀티캐스트 등)
 cargo clippy --workspace --all-targets   # 경고 0 유지
 cargo fmt --all -- --check
@@ -36,7 +36,7 @@ cargo fmt --all -- --check
 | --- | --- |
 | 현황 | STATUS(한 장) · DEVLOG(시간 역순 한 줄) · journal/(일자 상세) |
 | 계획 | TODO(마일스톤별) · MILESTONES |
-| 설계 | docs/00~30(번호 불변 · 신규는 append) · ADR 11종 |
+| 설계 | docs/00~35(번호 불변 · 신규는 append) · ADR 14종 |
 | 결정 | docs/10 결정 원장(DR-1~28) — 변경은 새 ADR/journal로만 |
 
 ## 저장소 구조

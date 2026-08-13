@@ -27,5 +27,5 @@
 - [[Development]] — 빌드·테스트·개발 규율
 - [[Release-Notes]] — 릴리스 이력
 
-> 상세 설계 문서 31종(00~30)·ADR 11종은 저장소 [docs/](https://github.com/SosomLab/nexa-beep/tree/main/docs)에 있다.
+> 상세 설계 문서 36종(00~35)·ADR 14종은 저장소 [docs/](https://github.com/SosomLab/nexa-beep/tree/main/docs)에 있다.
 > 이 위키는 **요약·안내**이고, 단일 진실 원천(SSOT)은 언제나 저장소 docs다.
