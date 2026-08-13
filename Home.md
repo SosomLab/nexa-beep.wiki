@@ -5,7 +5,7 @@
 
 - 조직: **SosomLab** · 개발: Sangyong Bae
 - 라이선스: PolyForm Noncommercial 1.0.0
-- 최신 릴리스: **v0.1.4** (2026-08-12 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
+- 최신 릴리스: **v0.1.6** (2026-08-13 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
 
 ## 정체성 (절대 원칙)
 
