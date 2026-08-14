@@ -16,7 +16,7 @@ MSRV 1.82(잠정) · 의존성 퍼미시브 온리(GPL/LGPL 금지).
 ## 테스트
 
 ```sh
-cargo test --workspace              # 전체(현재 573 green — main은 항상 green)
+cargo test --workspace              # 전체(현재 586 green — main은 항상 green)
 cargo test -- --ignored             # 실네트워크 필요 테스트(멀티캐스트 등)
 cargo clippy --workspace --all-targets   # 경고 0 유지
 cargo fmt --all -- --check

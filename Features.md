@@ -1,6 +1,6 @@
 # 기능 현황
 
-2026-08-14 기준 · 테스트 **573 green** · ★ **2-PC 실증 완료**(Windows↔macOS — IP 수동 등록·메시지·파일 왕복) · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md) · [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)
+2026-08-14 기준 · 테스트 **586 green** · ★ **2-PC 실증 완료**(Windows↔macOS — IP 수동 등록·메시지·파일 왕복) · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md) · [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)
 
 ## 되는 것 (실물 검증)
 
