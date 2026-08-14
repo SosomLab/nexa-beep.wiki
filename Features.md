@@ -1,6 +1,6 @@
 # 기능 현황
 
-2026-08-14 기준 · 테스트 **565 green** · ★ **2-PC 실증 완료**(Windows↔macOS — IP 수동 등록·메시지·파일 왕복) · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md) · [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)
+2026-08-14 기준 · 테스트 **573 green** · ★ **2-PC 실증 완료**(Windows↔macOS — IP 수동 등록·메시지·파일 왕복) · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md) · [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)
 
 ## 되는 것 (실물 검증)
 
@@ -39,7 +39,7 @@
 - **자격 미달 경고 모달** — 상호 대화 전 파일 전송이 막히면 "왜 + 뭘 하면 되는지"를 모달로(스팸 방어 규칙의 가시화)
 
 ### 셸·UI·설정
-- 커스텀 컨트롤 17종 + 경고 모달(전 플랫폼 동일 렌더) — 최신: **Switch**(mac/iOS 스타일 · 크기 배율 옵션)
+- 커스텀 컨트롤 18종 + 경고 모달(전 플랫폼 동일 렌더) — 최신: **Switch**(mac/iOS 스타일 · 크기 배율 옵션)
 - **텍스트 편집 기본기 일습** — 전체선택·복사/잘라내기/붙여넣기(모든 입력창)·더블/트리플 클릭·Shift+이동 선택·가로 스크롤·영역 밖 드래그 자동 진행
 - 설정 화면(VS Code식 — 트리·검색·즉시 적용) + **설정 영속**(ADR-0011 — 재시작 유지)
 - 테마 다크/라이트 + 주요 색 사용자 지정 · i18n 4개 언어(en/ko/zh/ja)
