@@ -5,7 +5,7 @@
 
 - 조직: **SosomLab** · 개발: Sangyong Bae
 - 라이선스: PolyForm Noncommercial 1.0.0
-- 최신 릴리스: **v0.1.6** (2026-08-13 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
+- 최신 릴리스: **v0.1.7** (2026-08-15 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
 
 ## 정체성 (절대 원칙)
 
@@ -27,5 +27,5 @@
 - [[Development]] — 빌드·테스트·개발 규율
 - [[Release-Notes]] — 릴리스 이력
 
-> 상세 설계 문서 36종(00~35)·ADR 14종은 저장소 [docs/](https://github.com/SosomLab/nexa-beep/tree/main/docs)에 있다.
+> 상세 설계 문서 38종(00~37)·ADR 15종은 저장소 [docs/](https://github.com/SosomLab/nexa-beep/tree/main/docs)에 있다.
 > 이 위키는 **요약·안내**이고, 단일 진실 원천(SSOT)은 언제나 저장소 docs다.

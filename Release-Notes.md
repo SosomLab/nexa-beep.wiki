@@ -2,6 +2,16 @@
 
 전체 자산·체크섬: [GitHub Releases](https://github.com/SosomLab/nexa-beep/releases)
 
+> 이후(v0.1.7 이래) 08-16~18의 다듬기는 아직 릴리스 전이다 — **소개글(Bio) 멀티라인 입력·스크롤바·개행 보존 · 지문 기반 검증(`/fingerprint`+`/verify` 직접) · 목록 우클릭 삭제 · 평문 3면 봉인 · i18n 전면 적용**. 다음 릴리스에 묶인다. 상세는 [docs/STATUS](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md).
+
+## v0.1.7 (2026-08-15)
+
+- **알림(3-OS)** — 정식 데스크톱 알림(mac UNUserNotificationCenter·Windows·Linux) · **클릭하면 해당 대화**(단일 창 = 전환 · 분리 창 = 대화 창)
+- **트레이/메뉴바 상주 완주**(Windows) — 아이콘 = 내 아바타 합성 · 우클릭 = 이름·열기·종료 · `ui.close_to_tray`(X = 트레이로 숨김 · 기본 off)
+- **신뢰 배지 개편** — 연결 상태를 색 + 실루엣 2중 부호화(적록 색각·저대비 대응) · 인증 배지 가족(차단·이름 충돌·첫 접촉)
+- **SAS 대조 지점** — 상대 프로필 카드에 안전 번호 출력·대조 완료 버튼(이후 08-18에 지문 비교로 전환)
+- M1 발견 견고화 · 대화창 명령 `/…` 도입
+
 ## v0.1.6 (2026-08-13)
 
 첫 2-PC 실증(Windows↔macOS IP 수동 등록·메시지·파일 왕복)에서 나온 피드백 일습.
