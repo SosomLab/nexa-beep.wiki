@@ -2,7 +2,7 @@
 
 전체 자산·체크섬: [GitHub Releases](https://github.com/SosomLab/nexa-beep/releases)
 
-> 이후(v0.1.7 이래) 08-16~18의 다듬기는 아직 릴리스 전이다 — **소개글(Bio) 멀티라인 입력·스크롤바·개행 보존 · 지문 기반 검증(`/fingerprint`+`/verify` 직접) · 목록 우클릭 삭제 · 평문 3면 봉인 · i18n 전면 적용**. 다음 릴리스에 묶인다. 상세는 [docs/STATUS](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md).
+> 이후(v0.1.7 이래 08-16~20)는 아직 릴리스 전이다 — **소개글(Bio) 멀티라인 · 지문 기반 검증 · 평문 3면 봉인 · i18n 전면 적용 · 발신 스트리밍(10GB 무정지)+지연 해시 · 송수신 상한 설정+송신 전 확인 · 전송 재개(이어받기) · 인챗 전송 제어(⏸▶✕·배치 배너·전체취소·자동 취소) · 요청 단위 승인·거절·제외 표시 · 요청당 최대 파일 수(1~5) · 그룹 기록 영속·초대 자가 수락 · 데이터 폴백 durable**. 다음 릴리스에 묶인다. 상세는 [docs/STATUS](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md).
 
 ## v0.1.7 (2026-08-15)
 
