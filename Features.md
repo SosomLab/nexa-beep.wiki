@@ -1,6 +1,6 @@
 # 기능 현황
 
-2026-08-20 기준 · 테스트 전부 green(상세 [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)) · ★ **2-PC 실증 완료**(Windows↔macOS — IP 수동 등록·메시지·파일 왕복) · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md)
+2026-08-20 기준 · 테스트 **717 green** · 공개 **v0.2.0**(상세 [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)) · ★ **2-PC 실증 완료**(Windows↔macOS — IP 수동 등록·메시지·파일 왕복) · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md)
 
 ## 되는 것 (실물 검증)
 
@@ -23,6 +23,7 @@
 - **읽지 않은 메시지 배지** — 목록에 개수 + 마지막 확인 시각 · 주 창 제목 "새 메시지 N" · **인바운드가 창을 열지 않는다**(여는 것은 사용자)
 - **메시지별 전달/읽음 표시** — 내 메시지 옆 점 마크(전달=점1·읽음=점2 · 색맹 안전 이중 부호화) · 전달·읽음은 **완전 독립 축** · 읽음은 창 열면 자동 · 둘 다 **수신자 설정으로 제어**(기본 On) + 검증 상대에게만(프라이버시 게이트)
 - **대화창 명령**(`/`로 시작 = 전송 안 됨) — `/help` · `/fingerprint`(내·상대 키 지문 출력) · `/verify`(직접 대조 완료) · `/unverify`(대조 취소) · `/trust`(신뢰 상태) · `/close`
+- ★ **CLI 단말**(`--chat-live`) — 터미널만으로 참여: `/peers` 발견 목록 · `/connect <번호|주소>` 골라서 대화 · 다중 `/send` · 요청 단위 승인 · 수신/읽음 확인 · **수신 전용 채널**(상대가 걸어오면 받아 두되 대화 자동 진입 없음) → [Install ▸ 명령어 사용법](Install#명령어-사용법)
 - **지문 기반 검증**(08-18 확정) — `/fingerprint` 로 키 지문을 확인하고 **전화·대면 등 다른 채널로 대조** → `/verify` 로 **직접 대조 완료**(파란 실 배지). 상대 프로필 카드의 **대조 완료(초록)/인증 취소(붉은 벽돌)** 버튼도 같은 동작
 
 ### 그룹 대화 (08-13 개통 · ADR-0012)
@@ -67,6 +68,8 @@
 - **상태 로깅 + 로그 보기**(옵션 · 기본 off) — 상태바 메시지를 일자별 파일로(진단용) · 설정에서 열기
 - **설정 검증 원복 규약** — 범위 밖 입력 = 즉시 경고 + 직전값 원복(전 컨트롤 공통) · 창 끝 드롭다운 잘림 방지
 - **데이터 폴백 종점 durable** — 임시 폴더 폐지(`~/.nexa-beep`) — OS 청소로 신원이 조용히 바뀌던 함정 제거
+
+- **시스템 시작 자동 실행**(3-OS · 사용자 수준 · 기본 켜짐 · 설정 ▸ 고급에서 해제) · **Windows 콘솔 창 없음**(v0.2.0)
 
 ### 배포
 - **v0.1.6 공개** — 5타깃 × 2채널 · 자산 14종 · SHA256SUMS · Homebrew 탭 · winget/choco 매니페스트(게시 대기)
