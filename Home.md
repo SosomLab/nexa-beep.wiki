@@ -5,7 +5,8 @@
 
 - 조직: **SosomLab** · 개발: Sangyong Bae
 - 라이선스: PolyForm Noncommercial 1.0.0
-- 최신 릴리스: **v0.2.0** (2026-08-20 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
+- 최신 릴리스: **v0.2.5** (2026-08-22 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
+- 릴레이 서버: **beepd-v0.2.5** (별도 릴리스 — [[Relay-Server]] 참조 · 공식 기본 서버 `beepd.sosomlab.com`)
 
 ## 정체성 (절대 원칙)
 
@@ -21,6 +22,7 @@
 ## 문서
 
 - [[Install]] — 설치(Homebrew·포터블·설치본)
+- [[Relay-Server]] — 릴레이 서버(다른 네트워크와 통신 · 공식 서버·자가 호스팅)
 - [[Features]] — 기능 현황(마일스톤별)
 - [[Architecture]] — 아키텍처 개요
 - [[Security]] — 보안 모델

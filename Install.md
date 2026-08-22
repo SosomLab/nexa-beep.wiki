@@ -56,6 +56,21 @@ tar xzf nexa-beep-{버전}-linux-x64-portable.tar.gz && ./nexa-beep
 > (설정 ▸ 프로필에 백업·복원 기능이 있다). 대화 기록은 기기를 따라가지 않는다(v1 한계).
 
 
+## 다른 네트워크의 상대와 (릴레이 서버)
+
+같은 LAN이 아닌 상대(집↔회사 등)와는 릴레이 서버를 경유한다 — **설정 › Server →
+Managed**만 켜면 공식 기본 서버(`beepd.sosomlab.com` — 앱 기본값)로 등록된다.
+상대 찾기·검증·자가 호스팅은 [[Relay-Server]] 참조. 서버는 종단 암호화 때문에
+대화 내용을 볼 수 없고 아무것도 저장하지 않는다.
+
+서버 자체를 설치하려면(자가 호스팅):
+
+```bash
+brew install kiros33/tap/nexa-beepd     # macOS(Apple Silicon)·Linux
+winget install SosomLab.NexaBeepd       # Windows (중앙 검수 통과 후)
+choco  install nexa-beepd               # Windows (중앙 검수 통과 후)
+```
+
 ## 명령어 사용법
 
 ### 대화창 명령 (GUI)
