@@ -5,8 +5,9 @@
 
 - 조직: **SosomLab** · 개발: Sangyong Bae
 - 라이선스: PolyForm Noncommercial 1.0.0
-- 최신 릴리스: **v0.2.6** (2026-08-23 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
+- 최신 릴리스: **v0.2.14** (2026-08-30 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
 - 릴레이 서버: **beepd-v0.2.5** (별도 릴리스 — [[Relay-Server]] 참조 · 공식 기본 서버 `beepd.sosomlab.com`)
+- 패키지 매니저: Homebrew ✓ · winget **v0.2.14 검수 중**(PR #427125/#427126 수동 리뷰) · Chocolatey **0.2.2 모더레이션 중** — 통과 전엔 Releases 자산 직접 → [[Install]]
 
 ## 정체성 (절대 원칙)
 
@@ -29,5 +30,5 @@
 - [[Development]] — 빌드·테스트·개발 규율
 - [[Release-Notes]] — 릴리스 이력
 
-> 상세 설계 문서 38종(00~37)·ADR 15종은 저장소 [docs/](https://github.com/SosomLab/nexa-beep/tree/main/docs)에 있다.
+> 상세 설계 문서 45종(00~44)·ADR 14종(✅13/📐1)은 저장소 [docs/](https://github.com/SosomLab/nexa-beep/tree/main/docs)에 있다.
 > 이 위키는 **요약·안내**이고, 단일 진실 원천(SSOT)은 언제나 저장소 docs다.
