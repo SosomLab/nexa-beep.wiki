@@ -48,6 +48,8 @@
 
 ```bash
 # 패키지 매니저 (beepd-v0.2.5부터)
+
+> 2026-09-03 현황: brew ✓ · winget `SosomLab.NexaBeepd` PR #422579 = 자동 검증 통과(`Validation-Completed`) · 모더레이터 승인 대기 · Chocolatey 모더레이션 대기.
 brew install kiros33/tap/nexa-beepd     # macOS(Apple Silicon) · Linux
 winget install SosomLab.NexaBeepd       # Windows (중앙 검수 통과 후)
 choco  install nexa-beepd               # Windows (중앙 검수 통과 후)
