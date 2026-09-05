@@ -1,6 +1,6 @@
 # 기능 현황
 
-2026-09-03 기준 · 테스트 **797 green**(Windows · macOS 799 — OS 조건부 스위트 차) · 공개 **v0.2.14**(2026-08-30 · 상세 [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)) · ★ **2-PC 실증 3-OS 전 조합**(Windows↔macOS↔Linux — 메시지·파일·프로필 왕복) · **실 NAT 릴레이/홀펀칭 실측**(집↔회사) · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md)
+2026-09-05 기준 · 테스트 **807 green**(macOS · Windows는 797+회귀 7) · 화면 안내는 [[User-Guide]] · 공개 **v0.2.14**(2026-08-30 · 상세 [docs/STATUS.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/STATUS.md)) · ★ **2-PC 실증 3-OS 전 조합**(Windows↔macOS↔Linux — 메시지·파일·프로필 왕복) · **실 NAT 릴레이/홀펀칭 실측**(집↔회사) · 상세: [docs/MILESTONES.md](https://github.com/SosomLab/nexa-beep/blob/main/docs/MILESTONES.md)
 
 ## 되는 것 (실물 검증)
 
@@ -20,7 +20,7 @@
 - OS 격리 표식 — macOS quarantine · **Windows MotW**(복원 후에도 유지)
 - **공유 그룹 채팅** — 한 방 대화 · 초대 수락제 · 기록 영속 · **그룹 파일 팬아웃**(그룹창 송수신 통합 · 합산 배너 · 자동 취소)
 - **클립보드 이미지 붙여넣기(Ctrl/⌘+V) = PNG 전송** — 3-OS 자체 구현(Win CF_DIB · mac NSPasteboard · Linux Wayland/X11 프로토콜 직접 · 도구 스폰 없음)
-- 암호화 대화 기록(ADR-0005) — 재시작 복원 · **크립토 셰레딩**(대화 삭제 = 데이터 키 폐기) · 저장 축 평문 0(격리물·PII·프로필 캐시 전부 봉인)
+- 암호화 대화 기록(ADR-0005) — 재시작 복원 · **크립토 셰레딩**(대화 삭제 = 데이터 키 폐기) · 저장 축 평문 0(격리물·PII·프로필 캐시 전부 봉인) · **비밀 파일 소유자 전용(0600 · 기동 시 예전 파일 정리 · v0.2.15)**
 
 ### 셸·UI·설정
 - 커스텀 컨트롤 19종(전 플랫폼 동일 렌더) · 목록 필터 바(Via/On/Who) · 정렬 4모드 · 핀 고정 · 읽지 않음 배지
@@ -43,7 +43,7 @@
 | --- | --- |
 | 스팸 방어(수신 제한 4축 — 그림자 차단·IP·자동 임시 차단) | 설계 확정(docs/38) — v1.0 필수 · 개발은 요청 시 |
 | 코드 서명·공증(macOS · Windows) | ⏸ 인증서 이슈 — 현재 미서명(Cask가 격리 표식 제거) |
-| winget / Chocolatey 중앙 게시 | 검수 중 — winget v0.2.14 PR #427125/#427126(수동 리뷰) · choco 0.2.2 모더레이션 |
+| winget / Chocolatey 중앙 게시 | 검수 중 — winget v0.2.14 PR #427125/#427126(수동 리뷰 · 코멘트 0) · choco = 검수자 요구 1건(아이콘 URL jsDelivr) 09-05 수정 · 재제출 대기 |
 | 실 NAT 홀펀칭 실기 · 서버 타입 협상 | 부분 실측(집↔회사) · 잔여 |
 | 다중 기기 신원(ADR-0007) · 공유 폴더(ADR-0009) · 수신자 릴레이/웹훅 | v2 |
 | 서버 모드(컨텐츠·관리 · ADR-0013) | 방향 설계만 — v1 이후 |
