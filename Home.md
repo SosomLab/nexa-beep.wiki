@@ -5,9 +5,9 @@
 
 - 조직: **SosomLab** · 개발: Sangyong Bae
 - 라이선스: PolyForm Noncommercial 1.0.0
-- 최신 릴리스: **v0.2.14** (2026-08-30 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
+- 최신 릴리스: **v0.2.15** (2026-09-07 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
 - 릴레이 서버: **beepd-v0.2.5** (별도 릴리스 — [[Relay-Server]] 참조 · 공식 기본 서버 `beepd.sosomlab.com`)
-- 패키지 매니저: Homebrew ✓ · winget **v0.2.14 검수 중**(PR #427125/#427126 수동 리뷰 · 코멘트 0) · Chocolatey **검수자 요구 1건(아이콘 URL → jsDelivr) 09-05 수정 · 재제출 대기** — 통과 전엔 Releases 자산 직접 → [[Install]]
+- 패키지 매니저: Homebrew ✓(0.2.15 자동 추종) · winget **v0.2.14 검수 중**(PR #427125/#427126 수동 리뷰 · 코멘트 0 — 통과 전 새 버전 제출 금지 규칙으로 0.2.15 제외) · Chocolatey **검수자 요구 1건(아이콘 URL → jsDelivr) 09-05 수정 · 재제출 대기**(0.2.15 제외) — 통과 전엔 Releases 자산 직접 → [[Install]]
 
 ## 정체성 (절대 원칙)
 

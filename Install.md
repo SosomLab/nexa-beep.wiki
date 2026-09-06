@@ -9,7 +9,7 @@
 | --- | --- |
 | 설치본(NSIS) | `nexa-beep-{버전}-windows-x64-setup.exe` — 사용자 단위(HKCU)·무권한 · 무인 설치 `/S` |
 | 포터블 | `nexa-beep-{버전}-windows-x64-portable.zip` 압축 해제 → `nexa-beep.exe` 더블클릭 |
-| winget / Chocolatey | **검수 중**(2026-09-05) — winget `SosomLab.NexaBeep`·`.Portable` **v0.2.14** PR #427125/#427126(자동 검증 통과 · 수동 리뷰 대기 · 코멘트 0) · Chocolatey `nexa-beep`·`nexa-beep-portable` 0.2.2 = **검수자 코멘트(09-04) "메커니즘 이상 없음 · 아이콘 URL만 jsDelivr로"** → 09-05 수정 · 같은 버전 재제출 대기. 통과 전엔 위 자산을 직접 받는다 |
+| winget / Chocolatey | **검수 중**(2026-09-07 · 0.2.15는 제외 — 직전 제출 통과 전 새 버전 제출 금지) — winget `SosomLab.NexaBeep`·`.Portable` **v0.2.14** PR #427125/#427126(자동 검증 통과 · 수동 리뷰 대기 · 코멘트 0) · Chocolatey `nexa-beep`·`nexa-beep-portable` 0.2.2 = **검수자 코멘트(09-04) "메커니즘 이상 없음 · 아이콘 URL만 jsDelivr로"** → 09-05 수정 · 같은 버전 재제출 대기. 통과 전엔 위 자산을 직접 받는다 |
 
 ARM64 자산(`windows-arm64`)도 동일 구성으로 제공된다.
 
