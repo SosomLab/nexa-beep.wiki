@@ -49,7 +49,7 @@
 ```bash
 # 패키지 매니저 (beepd-v0.2.5부터)
 
-> 2026-09-03 현황: brew ✓ · winget `SosomLab.NexaBeepd` PR #422579 = 자동 검증 통과(`Validation-Completed`) · 모더레이터 승인 대기 · Chocolatey 모더레이션 대기.
+> 2026-09-17 현황: **beepd-v0.2.6** — brew ✓(`nexa-beepd` 0.2.6 자동 추종) · winget `SosomLab.NexaBeepd` **#436461 재제출 검수 중**(0.2.5 PR #422579는 **VC++ 재배포 의존 결함**으로 닫았다 — 0.2.5 Windows 바이너리는 그 런타임 없는 서버에서 실행되지 않는다 · 0.2.6은 정적 CRT) · Chocolatey 0.2.5 검수 대기(통과 후 0.2.6).
 brew install kiros33/tap/nexa-beepd     # macOS(Apple Silicon) · Linux
 winget install SosomLab.NexaBeepd       # Windows (중앙 검수 통과 후)
 choco  install nexa-beepd               # Windows (중앙 검수 통과 후)
