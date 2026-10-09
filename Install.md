@@ -9,8 +9,8 @@
 | --- | --- |
 | 설치본(NSIS) | `nexa-beep-{버전}-windows-x64-setup.exe` — 사용자 단위(HKCU)·무권한 · 무인 설치 `/S` |
 | 포터블 | `nexa-beep-{버전}-windows-x64-portable.zip` 압축 해제 → `nexa-beep.exe` 더블클릭 |
-| winget | **포터블은 게시됐다**(2026-09-11) — `winget install SosomLab.NexaBeep.Portable`. ⚠ 다만 **0.2.14는 VC++ 재배포 패키지가 없으면 실행되지 않는다**(v0.2.16에서 수정 · 아래 참고) → **포터블 0.2.16 게시됨**(#436463 09-17 병합) · **설치본 0.2.16 #436462 모더레이터 대기**. 설치본은 통과 전까지 위 자산을 직접 받는다(최신 = 0.2.17) |
-| Chocolatey | **검수 대기**(09-26 재제출 — nuspec `<copyright>` 추가 · 앞서 09-17 설명 영문화) `nexa-beep`·`nexa-beep-portable` · 통과 전엔 위 자산 직접 |
+| winget | **포터블 0.2.17 게시** — `winget install SosomLab.NexaBeep.Portable`(⚠ 0.2.14는 VC++ 재배포 패키지가 없으면 실행되지 않는다 — v0.2.16에서 수정 · 아래 참고) · **설치본 0.2.16 #436462 모더레이터 대기**. 설치본은 통과 전까지 위 자산을 직접 받는다(최신 = 0.3.0) |
+| Chocolatey | **게시됨**(0.2.17) — `choco install nexa-beep` · `choco install nexa-beep-portable`. 새 버전(0.3.0)은 제출 뒤 모더레이터 검수를 거쳐 올라온다 — 그 전엔 위 자산 직접 |
 
 ARM64 자산(`windows-arm64`)도 동일 구성으로 제공된다.
 
@@ -29,11 +29,15 @@ brew install nexa-beep-portable
 ## Linux
 
 ```sh
-# deb
+# deb (Ubuntu 22.04+ · Debian 12+)
 sudo dpkg -i nexa-beep-{버전}-linux-x64.deb
+# rpm (Fedora · RHEL 계열 — v0.3.0부터)
+sudo dnf install ./nexa-beep-{버전}-linux-x64.rpm
 # 또는 포터블
 tar xzf nexa-beep-{버전}-linux-x64-portable.tar.gz && ./nexa-beep
 ```
+
+> ⚠ v0.2.17 이하의 `.deb`는 glibc 하한을 2.31로 적었지만 실제로는 2.39가 필요해 **Ubuntu 22.04·Debian 12에서 실행되지 않았다**. v0.3.0부터 22.04 기준으로 빌드하고 실제 요구값을 패키지에 적는다.
 
 ## 무결성 확인
 

@@ -5,9 +5,9 @@
 
 - 조직: **SosomLab** · 개발: Sangyong Bae
 - 라이선스: PolyForm Noncommercial 1.0.0
-- 최신 릴리스: **v0.2.17** (2026-09-26 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64 — 설치본+포터블)
+- 최신 릴리스: **v0.3.0** (2026-10-09 · 설정 화면 개편·라이선스·새 파일 대화상자 · Windows x64/ARM64 · macOS x64/ARM64 · Linux x64(`.deb`·`.rpm`) — 설치본+포터블 · [[Release-Notes]])
 - 릴레이 서버: **beepd-v0.2.6** (별도 릴리스 — [[Relay-Server]] 참조 · 공식 기본 서버 `beepd.sosomlab.com`)
-- 패키지 매니저: Homebrew ✓(0.2.17 자동 추종) · winget = **포터블 0.2.16 게시됨**(`winget install SosomLab.NexaBeep.Portable` · #436463 09-17 병합) · **설치본 0.2.16 #436462 · beepd 0.2.6 #436461 모더레이터 대기**(0.2.14는 VC++ 재배포 의존 결함으로 닫았다) · Chocolatey **`<copyright>` 반영 재제출 후 검수 대기**(09-26) — 통과 전엔 Releases 자산 직접 → [[Install]]
+- 패키지 매니저: Homebrew ✓(자동 추종) · Chocolatey = **0.2.17 게시**(`choco install nexa-beep` · `nexa-beep-portable` · beepd 0.2.6) · 0.3.0은 제출 뒤 검수 · winget = **포터블 0.2.17 게시**(`winget install SosomLab.NexaBeep.Portable`) · 설치본 0.2.16 #436462 · beepd 0.2.6 #436461 모더레이터 대기 — 검수 중인 버전은 Releases 자산 직접 → [[Install]]
 
 ## 정체성 (절대 원칙)
 
