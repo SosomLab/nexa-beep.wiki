@@ -11,7 +11,7 @@
 - **예기치 않은 종료를 기록한다** — 앱이 오류로 꺼지면 데이터 폴더의 `crash.log`에 시각·버전·위치·메시지가 남는다(본인만 읽을 수 있는 권한). 문제를 보고할 때 이 파일을 붙이면 원인을 바로 짚을 수 있다. 코드 위치와 오류 종류만 기록되며 대화 내용·파일 이름은 담기지 않는다.
 - **설정 창이 가벼워졌다** — 큰 화면에서 설정 창을 스크롤할 때 한 프레임이 약 29ms에서 11ms로 줄었다(macOS 실측).
 - 개발자용: 자동화 스크립트(`NEXA_SCRIPT`)에 `presence=<online|offline>` 단계가 생겼다.
-- 채널: GitHub Releases · Homebrew(자동 추종) · apt/dnf(pkg.sosomlab.com). Chocolatey는 0.6.0 검수가 끝날 때까지 0.6.1을 제출하지 않는다. winget은 0.6.0 제출 상태에 따라 정한다.
+- 채널: GitHub Releases · Homebrew(자동 추종) · apt/dnf(pkg.sosomlab.com). winget·Chocolatey는 0.6.0이 아직 검수 중이라 0.6.1을 바로 내지 않는다 — 0.6.0이 승인되면 0.6.1을 이어서 제출한다. 그 전엔 GitHub Releases 자산을 직접 받는다.
 
 릴레이 서버는 변경 없음(nexa-beepd 0.2.6 유지).
 
