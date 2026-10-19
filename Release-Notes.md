@@ -2,7 +2,7 @@
 
 전체 자산·체크섬: [GitHub Releases](https://github.com/SosomLab/nexa-beep/releases)
 
-## v0.6.1 (2026-10-20 · 준비 중 — 태그 전)
+## v0.6.1 (2026-10-20)
 
 **macOS 크래시 수정 + 오프라인 상태가 한눈에 보인다 · 설정 창이 가벼워졌다.**
 
