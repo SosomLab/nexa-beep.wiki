@@ -9,8 +9,8 @@
 | --- | --- |
 | 설치본(NSIS) | `nexa-beep-{버전}-windows-x64-setup.exe` — 사용자 단위(HKCU)·무권한 · 무인 설치 `/S` |
 | 포터블 | `nexa-beep-{버전}-windows-x64-portable.zip` 압축 해제 → `nexa-beep.exe` 더블클릭 |
-| winget | **게시됨** — 설치본 `winget install SosomLab.NexaBeep`(0.6.0) · 포터블 `winget install SosomLab.NexaBeep.Portable`(0.6.1)(⚠ 0.2.14는 VC++ 재배포 패키지가 없으면 실행되지 않는다 — v0.2.16에서 수정 · 아래 참고). 설치본 0.6.1 PR은 작성자 응답 대기 · 0.7.0~0.9.0 제출은 보류 — 최신(0.9.0)은 위 자산 직접 |
-| Chocolatey | **게시됨(0.6.0 승인)** — `choco install nexa-beep` · `choco install nexa-beep-portable`. 0.7.0~0.9.0은 아직 제출하지 않았다(최신 = 0.9.0) — 그 전엔 위 자산 직접 |
+| winget | **게시됨** — 설치본 `winget install SosomLab.NexaBeep`(0.8.0 · 외부 기여 매니페스트 · 설치 파일 해시 = 공식 자산 일치) · 포터블 `winget install SosomLab.NexaBeep.Portable`(0.6.1)(⚠ 0.2.14는 VC++ 재배포 패키지가 없으면 실행되지 않는다 — v0.2.16에서 수정 · 아래 참고). 0.9.0 제출은 대기 — 최신(0.9.0)은 위 자산 직접 |
+| Chocolatey | **게시됨(0.6.0 승인)** — `choco install nexa-beep` · `choco install nexa-beep-portable`. **0.9.0 제출(11-07 · 검수 대기)** — 승인 전엔 0.6.0이 설치되므로 최신은 위 자산 직접 |
 
 ARM64 자산(`windows-arm64`)도 동일 구성으로 제공된다.
 
