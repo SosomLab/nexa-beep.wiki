@@ -2,6 +2,15 @@
 
 전체 자산·체크섬: [GitHub Releases](https://github.com/SosomLab/nexa-beep/releases)
 
+## 릴레이 서버 nexa-beepd 1.0.0 (2026-11-08)
+
+**와이어 v2 — 구버전과 호환되지 않는다.** 공식 서버 `beepd.sosomlab.com:47300`도 1.0.0으로 바뀌었다(서버 신원 핀은 그대로).
+
+- **⚠ Nexa Beep 0.9.0 이하는 서버 모드(managed)로 접속하지 못한다** — 다음 앱 버전(0.10)부터 다시 붙는다. LAN 안 직접 대화·파일은 서버와 무관하게 그대로 된다.
+- 새 핸드셰이크: 세대 표시(프리앰블) → 암호 세션(Noise) → 인사·능력·상한 교환. 앱이 서버 세대가 다르면 "서버가 다른 세대 — 앱 업데이트 필요"로 알려 준다(0.10부터).
+- 서버 쪽: 모듈 정리 · 우아한 종료(재접속 힌트) · 같은 포트 헬스 확인 · 환경변수 설정(`BEEPD_PORT/BIND/KEY/RATE/VERBOSE`).
+- 자산: Releases [`beepd-v1.0.0`](https://github.com/SosomLab/nexa-beep/releases/tag/beepd-v1.0.0)(linux x64/arm64 · macOS arm64 · Windows x64 · SHA256SUMS) · Homebrew `nexa-beepd` 1.0.0 · winget 검수 중 · Chocolatey는 0.2.6 그대로.
+
 ## v0.9.0 (2026-11-07)
 
 **큰 파일을 받아도 메모리가 오르지 않는다(256MiB 수신 피크 521MB → 8MB) · 발견 광고 끄기(조용한 노드) · 키보드만으로 다 쓴다 · 창 투명도.**
