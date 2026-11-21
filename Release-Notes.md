@@ -2,6 +2,15 @@
 
 전체 자산·체크섬: [GitHub Releases](https://github.com/SosomLab/nexa-beep/releases)
 
+## 릴레이 서버 nexa-beepd 1.1.0 (2026-11-21)
+
+**버전만 맞춘 릴리스 — 서버 동작·와이어(v2)는 1.0.0과 같다.**
+
+- 패키지 채널의 서버 버전을 한 줄로 맞추려고 냈다. Chocolatey의 nexa-beepd가 구세대(0.2.6)에 머물러 있었다.
+- Nexa Beep 0.10.0 이상과 그대로 호환된다. 0.9.0 이하가 서버 모드로 접속하지 못하는 것도 1.0.0과 같다.
+- 공식 서버 `beepd.sosomlab.com:47300`도 1.1.0으로 바뀌었다. 서버 신원 핀은 그대로라 다시 승인할 필요가 없다.
+- 자산: Releases [`beepd-v1.1.0`](https://github.com/SosomLab/nexa-beep/releases/tag/beepd-v1.1.0)(linux x64/arm64 · macOS arm64 · Windows x64 · SHA256SUMS) · Homebrew `nexa-beepd` 1.1.0 · Chocolatey·winget = 검수 대기.
+
 ## v0.10.1 (2026-11-08)
 
 **작은 보완 2건 — 여러 기기 전송 진행 표시 · 서버 재시작 때 재접속.**
